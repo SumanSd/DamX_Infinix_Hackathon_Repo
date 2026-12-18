@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+frontend/dist/
+**/.venv/
+**/__pycache__/
+ml-service/.env
+ml-service/data/*.csv
+ml-service/data/*.json
+ml-service/models/*.joblib
+ml-service/models/*.json
+backend/.env
+.env
+npm-debug.log*
